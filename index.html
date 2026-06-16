@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en" data-palette="parchment" data-motion="lively">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joo Lee Chan — Premium Mizhu · Est. 1906</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav">
+  <a class="nav__brand" href="#top">Joo&nbsp;Lee&nbsp;Chan <span class="est">EST. 1906</span></a>
+  <div class="nav__links">
+    <a href="#heritage">Heritage</a>
+    <a href="#craft">The Craft</a>
+    <a href="#wine">The Wine</a>
+    <a href="#range">The Range</a>
+    <a href="#trade">Trade &amp; Gifting</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="nav__lang">
+    <button class="active">EN</button><span class="sep">·</span>
+    <button>中文</button><span class="sep">·</span>
+    <button>日本語</button>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero__bg">
+    <div class="hero__img" data-parallax="0.12">
+      <image-slot id="jlc-hero" src="uploads/bi_05.png" placeholder="Drop hero image — distillery atmosphere, steam, or a slow pour" fit="cover"></image-slot>
+    </div>
+  </div>
+  <div class="hero__veil"></div>
+
+  <div class="seal" data-parallax="-0.06" aria-hidden="true">
+    <svg viewBox="0 0 200 200">
+      <g class="seal-spin">
+        <defs><path id="sealcircle" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"></path></defs>
+        <text fill="var(--gold)" font-family="var(--mono)" font-size="13" letter-spacing="5">
+          <textPath href="#sealcircle" startOffset="0">JOO LEE CHAN · PREMIUM MIZHU · EST. 1906 · </textPath>
+        </text>
+      </g>
+      <circle cx="100" cy="100" r="52" fill="none" stroke="var(--accent)" stroke-width="1.2"></circle>
+      <text x="100" y="113" text-anchor="middle" font-family="var(--display)" font-size="46" fill="var(--accent)">酒</text>
+    </svg>
+  </div>
+
+  <div class="hero__inner">
+    <div class="hero__eyebrow" data-reveal="fade">
+      <span class="line"></span>
+      <span class="eyebrow">Premium Mizhu · 米酒 · Malaysia</span>
+    </div>
+    <h1>
+      <span class="l1" data-split>Unchanged</span>
+      <span class="l2" data-split data-delay-base="380">since 1906.</span>
+    </h1>
+    <p class="hero__sub" data-reveal style="--d:900ms">A premium rice wine, made by the same distillation process and the same natural ingredients for more than a century.</p>
+    <div class="hero__meta" data-reveal style="--d:1100ms">
+      <div class="stat"><div class="n" data-count="120" data-suffix="+">120+</div><div class="k">Years of unbroken craft</div></div>
+      <div class="stat"><div class="n">1906</div><div class="k">Established · Malaysia</div></div>
+      <div class="stat"><div class="n" data-count="100" data-suffix="%">100%</div><div class="k">Natural ingredients</div></div>
+    </div>
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true"><span>Scroll</span><span class="bar"></span></div>
+</header>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Premium Mizhu</span><span>米酒</span><span>Natural Ingredients</span><span>Pot-Distilled</span><span>Established 1906</span><span>日本語 · 中文 · English</span>
+    <span>Premium Mizhu</span><span>米酒</span><span>Natural Ingredients</span><span>Pot-Distilled</span><span>Established 1906</span><span>日本語 · 中文 · English</span>
+  </div>
+</div>
+
+<!-- ============ STATEMENT ============ -->
+<section class="statement wrap-narrow">
+  <p data-reveal="fade">Our premium mizhu has been made using the same <span class="hl">distillation process</span> and <span class="hl">natural ingredients</span> — to keep the same outstanding quality, since 1906.</p>
+  <div class="attr" data-reveal="fade" style="--d:300ms">— The Joo Lee Chan house</div>
+</section>
+
+<!-- ============ HERITAGE ============ -->
+<section class="heritage section-pad" id="heritage">
+  <div class="wrap">
+    <div class="heritage__grid">
+      <div class="heritage__img" data-reveal="left">
+        <image-slot id="jlc-heritage" src="uploads/JooLeeChan1.png" placeholder="Drop heritage image — founder, original premises, or aged bottles" fit="contain"></image-slot>
+        <div class="tag">Joo Lee Chan · Petaling Street, est. 1906</div>
+      </div>
+      <div class="heritage__copy">
+        <div class="section-head" style="margin-bottom:2rem">
+          <span class="eyebrow" data-reveal="fade">The Heritage</span>
+          <h2 data-reveal>A house that <span class="serif-italic">refuses</span> to change.</h2>
+          <p class="lead" data-reveal style="--d:150ms">For more than a century, one rice wine has been made the same way — the same grains, the same patient distillation, the same standard set in 1906. What changes around it never changes what is in the bottle.</p>
+        </div>
+        <div class="timeline" data-reveal style="--d:250ms">
+          <div class="timeline__item">
+            <div class="yr">1906</div>
+            <div><h4>The founding</h4><p>Joo Lee Chan begins making premium mizhu — rice wine of outstanding quality.</p></div>
+          </div>
+          <div class="timeline__item">
+            <div class="yr">The recipe</div>
+            <div><h4>Natural ingredients</h4><p>The same natural ingredients, unchanged through every single batch.</p></div>
+          </div>
+          <div class="timeline__item">
+            <div class="yr">The method</div>
+            <div><h4>One distillation</h4><p>The same distillation process, kept by hand for over a hundred years.</p></div>
+          </div>
+          <div class="timeline__item">
+            <div class="yr">Today</div>
+            <div><h4>At the table</h4><p>Carried to kitchens and cellars in Malaysia and beyond — in 中文, 日本語 and English.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="heritage__marks" data-reveal style="--d:200ms">
+      <span class="marks__label">The trademark, through the years</span>
+      <div class="marks__row">
+        <figure><div class="frame"><img src="uploads/con_01.png" alt="Original carved printing blocks" loading="lazy"></div><figcaption>Carved blocks</figcaption></figure>
+        <figure><div class="frame"><img src="uploads/label1.png" alt="Yu Lee Chan old three-distilled label" loading="lazy"></div><figcaption>裕利棧 · 舊三蒸酒</figcaption></figure>
+        <figure><div class="frame"><img src="uploads/label4.png" alt="Luan Bee Tong plum-blossom medicinal wine label" loading="lazy"></div><figcaption>鑾美堂藥酒行</figcaption></figure>
+        <figure><div class="frame"><img src="uploads/label5.png" alt="Samsu Herba Cina, Luan Bee Tong label" loading="lazy"></div><figcaption>Samsu Herba Cina</figcaption></figure>
+        <figure><div class="frame"><img src="uploads/label2.png" alt="Luan Bee Tong Samsu Herba Cina line-drawing label" loading="lazy"></div><figcaption>Luan Bee Tong</figcaption></figure>
+        <figure><div class="frame"><img src="uploads/label3.png" alt="Three-distilled Mizhu, 1906" loading="lazy"></div><figcaption>三蒸米酒 · 1906</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CRAFT ============ -->
+<section class="section-pad" id="craft">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal="fade">The Craft</span>
+      <h2 data-reveal>Four steps, <span class="serif-italic">never</span> hurried.</h2>
+      <p class="lead" data-reveal style="--d:150ms">A process that has earned its patience. Nothing is added to speed it; nothing is taken away to cheapen it.</p>
+    </div>
+    <div class="craft__grid">
+      <div class="craft__cell" data-reveal style="--d:0ms">
+        <span class="step">Step 01</span>
+        <div class="glyph">一</div>
+        <h4>Rice &amp; water</h4>
+        <p>Clean grain and water begin every batch — the simplest of starts, chosen with care.</p>
+      </div>
+      <div class="craft__cell" data-reveal style="--d:120ms">
+        <span class="step">Step 02</span>
+        <div class="glyph">二</div>
+        <h4>Ferment</h4>
+        <p>Steamed rice meets natural cultures. Time, warmth and patience do the work.</p>
+      </div>
+      <div class="craft__cell" data-reveal style="--d:240ms">
+        <span class="step">Step 03</span>
+        <div class="glyph">三</div>
+        <h4>Distil</h4>
+        <p>The wine is drawn off by the same distillation process held for over a century.</p>
+      </div>
+      <div class="craft__cell" data-reveal style="--d:360ms">
+        <span class="step">Step 04</span>
+        <div class="glyph">四</div>
+        <h4>Rest &amp; seal</h4>
+        <p>It settles into its clarity, then is sealed — ready for the table and the cellar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE WINE ============ -->
+<section class="wine section-pad dark-band" id="wine">
+  <div class="wrap">
+    <div class="wine__grid">
+      <div class="wine__stage">
+        <div class="wine__ghost" data-parallax="0.06" aria-hidden="true">1906</div>
+        <div class="wine__halo" aria-hidden="true"></div>
+        <div class="wine__bottle" data-reveal="scale" data-parallax="-0.05">
+          <image-slot id="jlc-bottle" src="uploads/Mizhu Special.png" placeholder="Drop bottle shot — on transparent or dark ground" fit="contain"></image-slot>
+        </div>
+      </div>
+      <div class="wine__detail">
+        <span class="eyebrow" data-reveal="fade">The Expression</span>
+        <h2 data-reveal style="font-size:clamp(2.6rem,5vw,4.4rem);margin-top:1rem">Special Mizhu <span class="serif-italic" style="color:var(--gold);display:block;font-size:.55em">特別美酒 · Three-distilled</span></h2>
+        <p data-reveal style="--d:150ms;color:var(--ink-2);margin-top:1.4rem;max-width:42ch">Clean, warming and true to its grain — three-distilled rice wine, equally at home enriching a dish or poured slowly among friends. One outstanding quality, kept since 1906.</p>
+        <div class="wine__specs" data-reveal style="--d:300ms">
+          <div class="spec"><span class="k">Style</span><span class="v">Mizhu 米酒</span></div>
+          <div class="spec"><span class="k">Strength</span><span class="v">39% alc.</span></div>
+          <div class="spec"><span class="k">Ingredients</span><span class="v">Rice · sugar · yeast · water</span></div>
+          <div class="spec"><span class="k">Method</span><span class="v">Three-distilled</span></div>
+          <div class="spec"><span class="k">Formats</span><span class="v">150 · 300 · 600 ml</span></div>
+          <div class="spec"><span class="k">Heritage</span><span class="v">Since 1906</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE RANGE ============ -->
+<section class="range section-pad dark-band" id="range">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal="fade">The Range</span>
+      <h2 data-reveal>Beyond the <span class="serif-italic">original.</span></h2>
+      <p class="lead" data-reveal style="--d:150ms">The same house, the same standard — carried into new expressions for the modern table.</p>
+    </div>
+    <div class="range__grid">
+      <figure class="range__feature" data-reveal="left">
+        <div class="range__img range__img--wide"><img src="uploads/hana.png" alt="hana infused Mizhu — six flavours" loading="lazy"></div>
+        <figcaption>
+          <span class="range__no">01 / Infused</span>
+          <h3>hana <span class="serif-italic">Mizhu</span></h3>
+          <p>Rice wine, gently infused — Lime · Lychee · Yuzu · Coffee · Original · Rose. A lighter, contemporary way to pour.</p>
+        </figcaption>
+      </figure>
+      <figure class="range__side" data-reveal="right">
+        <div class="range__img range__img--tall"><img src="uploads/Ginger Wine.png" alt="JLC Ginger Wine 純姜酒" loading="lazy"></div>
+        <figcaption>
+          <span class="range__no">02 / Warming</span>
+          <h3>Ginger Wine <span class="serif-italic">純姜酒</span></h3>
+          <p>Pure ginger, slow-built warmth — a classic, bottled.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRADE & GIFTING ============ -->
+<section class="section-pad" id="trade">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal="fade">Trade &amp; Gifting</span>
+      <h2 data-reveal>Bring it <span class="serif-italic">to your table.</span></h2>
+    </div>
+    <div class="duo">
+      <article class="card" data-reveal="left">
+        <div class="card__no">01 / For Trade</div>
+        <h3>Restaurants &amp; distributors</h3>
+        <p>A heritage rice wine that holds its own on a list and behind a kitchen pass. Wholesale and distribution enquiries welcome across Malaysia and export markets.</p>
+        <a class="card__link" href="#contact">Open a trade account <span></span></a>
+      </article>
+      <article class="card" data-reveal="right">
+        <div class="card__no">02 / For Collectors</div>
+        <h3>Gifting &amp; the cellar</h3>
+        <p>More than a century in a single bottle — a considered gift and a keeper for the shelf. Ask about presentation cases and collector enquiries.</p>
+        <a class="card__link" href="#contact">Enquire about gifting <span></span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact section-pad" id="contact">
+  <div class="wrap">
+    <div class="contact__grid">
+      <div>
+        <span class="eyebrow" data-reveal="fade">Contact</span>
+        <h2 data-reveal style="margin-top:1rem">Pour <span class="serif-italic">with us.</span></h2>
+        <p data-reveal style="--d:150ms;color:var(--ink-2);margin-top:1.2rem;max-width:38ch">Trade, gifting and collector enquiries — we would be glad to hear from you.</p>
+        <a class="big-cta" href="#contact" data-reveal style="--d:250ms">Start an enquiry →</a>
+      </div>
+      <div class="contact__info" data-reveal="right">
+        <div>
+          <div class="lbl">Company</div>
+          Joo Lee Chan Sdn Bhd<br>Co. Reg. No. 195801000181 (3314-V)
+        </div>
+        <div>
+          <div class="lbl">Languages</div>
+          English · 中文 · 日本語
+        </div>
+        <div>
+          <div class="lbl">Enquiries</div>
+          hello@jlcwines.com
+        </div>
+      </div>
+    </div>
+    <div class="foot">
+      <span>© 2014 Joo Lee Chan Sdn Bhd · All Rights Reserved</span>
+      <span>Premium Mizhu · Est. 1906</span>
+    </div>
+  </div>
+</section>
+
+<div id="tweaks-root"></div>
+
+<!-- ============ SCRIPTS ============ -->
+<script src="image-slot.js"></script>
+<script src="motion.js"></script>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="tweaks-app.jsx"></script>
+
+</body>
+</html>
